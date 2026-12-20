@@ -37,7 +37,7 @@
         <div class="card-shade"></div><div class="card-content"><span class="card-number">01 / INFRASTRUCTURE</span><h3>Network & infrastructure security</h3><p>Understand your environment, reduce exposure and build a stronger foundation for the business.</p><a href="#contact" aria-label="Discuss network and infrastructure security">↗</a></div>
       </article>
       <article class="expertise-card">
-        <img src="https://images.unsplash.com/photo-155594 siste?auto=format&fit=crop&w=1000&q=85" alt="Developer workstation displaying code" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?auto=format&fit=crop&w=1000&q=85" alt="Developer workstation displaying code" loading="lazy">
         <div class="card-shade"></div><div class="card-content"><span class="card-number">02 / APPLICATIONS</span><h3>Application security</h3><p>Find weaknesses before they become business problems.</p><a href="#contact" aria-label="Discuss application security">↗</a></div>
       </article>
       <article class="expertise-card">
