@@ -1,7 +1,15 @@
-<footer class="site-footer"><div class="container">
-<div class="footer-top">
-<div class="footer-brand"><a class="brand" href="<?php echo esc_url(home_url('/')); ?>"><span class="brand-mark">هـ</span><span>هامون<small>امین ارتباطات هامون</small></span></a><p>امنیت اتفاقی نیست. ما در کنار سازمان‌ها هستیم تا ریسک‌های دیجیتال را بهتر بشناسند و با اطمینان بیشتری از زیرساخت‌های خود محافظت کنند.</p></div>
-<div class="footer-col"><strong>دسترسی سریع</strong><a href="<?php echo esc_url(home_url('/#services')); ?>">خدمات تخصصی</a><a href="<?php echo esc_url(home_url('/#about')); ?>">درباره هامون</a><a href="<?php echo esc_url(home_url('/blog/')); ?>">وبلاگ</a><a href="<?php echo esc_url(home_url('/#contact')); ?>">تماس با ما</a></div>
-<div class="footer-col"><strong>ارتباط با ما</strong><a href="tel:<?php echo esc_attr(preg_replace('/[^0-9+]/','',get_theme_mod('hamoon_phone','0990000000'))); ?>"><?php echo esc_html(get_theme_mod('hamoon_phone','0990000000')); ?></a><a href="mailto:<?php echo esc_attr(get_theme_mod('hamoon_email','info@aeh24.ir')); ?>"><?php echo esc_html(get_theme_mod('hamoon_email','info@aeh24.ir')); ?></a><span>پاسخگو در تمام روزهای هفته</span></div>
-</div><div class="footer-bottom"><span>© <?php echo esc_html(date_i18n('Y')); ?> شرکت امین ارتباطات هامون</span><span>طراحی‌شده برای اعتماد، ساخته‌شده برای امنیت.</span></div>
-</div></footer><?php wp_footer(); ?></body></html>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="<?php echo esc_url(home_url('/')); ?>"><span class="brand-mark">A<span>.</span></span><span class="brand-name">AEH24<small>AMIN ERTEBATAT HAMOON</small></span></a>
+        <p>Clarity in complexity. Confidence in every connection.</p>
+      </div>
+      <div class="footer-nav"><span class="footer-label">EXPLORE</span><a href="<?php echo esc_url(home_url('/#expertise')); ?>">Expertise</a><a href="<?php echo esc_url(home_url('/#approach')); ?>">Our approach</a><a href="<?php echo esc_url(home_url('/#about')); ?>">About us</a><a href="<?php echo esc_url(home_url('/blog/')); ?>">Insights</a></div>
+      <div class="footer-nav"><span class="footer-label">GET IN TOUCH</span><a href="mailto:<?php echo esc_attr(get_theme_mod('hamoon_email','info@aeh24.ir')); ?>"><?php echo esc_html(get_theme_mod('hamoon_email','info@aeh24.ir')); ?></a><a href="<?php echo esc_url(home_url('/#contact')); ?>">Start a conversation ↗</a></div>
+      <div class="footer-note"><span class="status-dot"></span> Built around what matters. Protected by design.</div>
+    </div>
+    <div class="footer-bottom"><span>© <?php echo esc_html(date_i18n('Y')); ?> Amin Ertebatat Hamoon. All rights reserved.</span><a href="<?php echo esc_url(home_url('/')); ?>">AEH24 — Digital security, thoughtfully delivered.</a></div>
+  </div>
+</footer>
+<?php wp_footer(); ?></body></html>
