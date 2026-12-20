@@ -2,9 +2,19 @@
 
 A custom, lightweight WordPress theme concept for a modern cybersecurity company.
 
+## Create a release
+
+1. Open the repository's **Actions** tab.
+2. Select **Build and publish WordPress theme release**.
+3. Click **Run workflow**.
+4. Keep the version as `v1.0.0` (or enter another version) and run it.
+5. When the workflow succeeds, open **Releases**. The release will include `hamoon-custom-theme.zip`, ready to upload to WordPress.
+
+The workflow validates PHP syntax, packages the theme folder contents at the ZIP root, creates the GitHub Release and attaches the installable ZIP. It can also publish automatically when a `v*` tag is pushed.
+
 ## Install
 
-1. Download `hamoon-custom-theme.zip` from the repository.
+1. Download `hamoon-custom-theme.zip` from the GitHub Release assets.
 2. In WordPress, go to **Appearance → Themes → Add New → Upload Theme**.
 3. Upload the ZIP and activate the theme.
 4. Review the site on a staging installation before using it in production.
@@ -20,7 +30,7 @@ A custom, lightweight WordPress theme concept for a modern cybersecurity company
 
 ## Project structure
 
-The installable theme is packaged as `hamoon-custom-theme.zip`.
+Theme source files live in `hamoon-custom-theme/`.
 
 ## Important
 
