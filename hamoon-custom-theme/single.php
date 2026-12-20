@@ -1,0 +1,1 @@
+<?php get_header(); ?><main class="container"><header class="page-hero"><div class="section-kicker"><?php echo esc_html(get_the_date()); ?> · HAMOON JOURNAL</div><h1><?php the_title(); ?></h1></header><div class="content-area"><article class="entry-content"><?php while(have_posts()):the_post();the_content();endwhile; ?></article></div></main><?php get_footer(); ?>
