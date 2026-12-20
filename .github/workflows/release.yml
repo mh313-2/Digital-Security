@@ -1,0 +1,47 @@
+name: Build and publish WordPress theme release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version (for example v1.0.0)"
+        required: true
+        default: "v1.0.0"
+        type: string
+      prerelease:
+        description: "Mark this as a prerelease"
+        required: true
+        default: false
+        type: boolean
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Validate PHP syntax
+        run: |
+          find hamoon-custom-theme -name '*.php' -print0 | xargs -0 -n1 php -l
+
+      - name: Build installable WordPress theme ZIP
+        run: |
+          cd hamoon-custom-theme
+          zip -r ../hamoon-custom-theme.zip .
+
+      - name: Create GitHub Release and attach ZIP
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event_name == 'workflow_dispatch' && inputs.version || github.ref_name }}
+          target_commitish: main
+          name: AEH24 WordPress Theme ${{ github.event_name == 'workflow_dispatch' && inputs.version || github.ref_name }}
+          generate_release_notes: true
+          prerelease: ${{ github.event_name == 'workflow_dispatch' && inputs.prerelease || false }}
+          files: hamoon-custom-theme.zip
