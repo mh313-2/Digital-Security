@@ -1,0 +1,1 @@
+<?php get_header(); ?><main class="container content-area"><div class="page-hero"><div class="section-kicker">404 / NOT FOUND</div><h1>این صفحه پیدا نشد.</h1><p class="hero-copy">ممکن است نشانی تغییر کرده باشد یا صفحه در دسترس نباشد.</p><a class="button" href="<?php echo esc_url(home_url('/')); ?>">بازگشت به خانه ↗</a></div></main><?php get_footer(); ?>
