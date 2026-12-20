@@ -1,0 +1,29 @@
+name: Package WordPress theme
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "hamoon-custom-theme/**"
+      - ".github/workflows/package-theme.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate PHP syntax
+        run: |
+          find hamoon-custom-theme -name '*.php' -print0 | xargs -0 -n1 php -l
+      - name: Build installable theme ZIP
+        run: zip -r hamoon-custom-theme.zip hamoon-custom-theme
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hamoon-custom-theme
+          path: hamoon-custom-theme.zip
+          if-no-files-found: error
+          retention-days: 30
