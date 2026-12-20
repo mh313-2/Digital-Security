@@ -11,8 +11,8 @@ The photography has been selected to feel documentary, architectural and editori
 | Penetration testing | Analyst in a security operations centre | [Vodafone SOC page](https://www.vodafone.es/c/empresas/soc-ciberseguridad/) |
 | Digital trust | Blue glass building at night | [Nick Fewings / Unsplash](https://unsplash.com/photos/blue-and-black-glass-building-during-night-time-ZsoEdwX6YIw) |
 | Manifesto | Geometric concrete architecture | [Max Małecki / Unsplash](https://unsplash.com/photos/gray-concrete-building-during-daytime-uXVUj9YPii0) |
-| About | Illuminated modern skyscraper | [Rafael Garcin / Unsplash](https://unsplash.com/photos/a-very-tall-building-in-the-middle-of-a-city-at-night-Gu9AHg61l0k) |
-| Contact | Team collaboration photograph | [Unsplash](https://unsplash.com/) |
+| About | Illuminated modern skyscraper | [Rafael Garcin / Unsplash](https://unsplash.com/pt-br/fotografias/arranha-ceu-moderno-iluminado-a-noite-com-luzes-coloridas-kYuU-pyhCMY) |
+| Contact | Team collaboration photograph | [Unsplash image CDN](https://images.unsplash.com/photo-1521737711867-e3b97375f902) |
 
 ## Notes
 
