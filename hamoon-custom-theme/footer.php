@@ -1,0 +1,7 @@
+<footer class="site-footer"><div class="container">
+<div class="footer-top">
+<div class="footer-brand"><a class="brand" href="<?php echo esc_url(home_url('/')); ?>"><span class="brand-mark">هـ</span><span>هامون<small>امین ارتباطات هامون</small></span></a><p>امنیت اتفاقی نیست. ما در کنار سازمان‌ها هستیم تا ریسک‌های دیجیتال را بهتر بشناسند و با اطمینان بیشتری از زیرساخت‌های خود محافظت کنند.</p></div>
+<div class="footer-col"><strong>دسترسی سریع</strong><a href="<?php echo esc_url(home_url('/#services')); ?>">خدمات تخصصی</a><a href="<?php echo esc_url(home_url('/#about')); ?>">درباره هامون</a><a href="<?php echo esc_url(home_url('/blog/')); ?>">وبلاگ</a><a href="<?php echo esc_url(home_url('/#contact')); ?>">تماس با ما</a></div>
+<div class="footer-col"><strong>ارتباط با ما</strong><a href="tel:<?php echo esc_attr(preg_replace('/[^0-9+]/','',get_theme_mod('hamoon_phone','0990000000'))); ?>"><?php echo esc_html(get_theme_mod('hamoon_phone','0990000000')); ?></a><a href="mailto:<?php echo esc_attr(get_theme_mod('hamoon_email','info@aeh24.ir')); ?>"><?php echo esc_html(get_theme_mod('hamoon_email','info@aeh24.ir')); ?></a><span>پاسخگو در تمام روزهای هفته</span></div>
+</div><div class="footer-bottom"><span>© <?php echo esc_html(date_i18n('Y')); ?> شرکت امین ارتباطات هامون</span><span>طراحی‌شده برای اعتماد، ساخته‌شده برای امنیت.</span></div>
+</div></footer><?php wp_footer(); ?></body></html>
